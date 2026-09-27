@@ -19,13 +19,17 @@
 
 - **OpenStreetMap**（ODbL 1.0）— 道路の形状・名称・立ち寄りスポット
 - **「国土数値情報（道路データ）」（国土交通省）N13・2024 年度版**（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）— 道路幅員。GTGO が加工して利用しています
+- **「交通規制情報」（公益財団法人日本道路交通情報センター）**（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.ja)）— 制限速度。GTGO が加工して利用しています。出典: <https://www.jartic.or.jp/service/opendata/>
 
 ```
 © OpenStreetMap contributors ／「国土数値情報（道路データ）」（国土交通省）を加工して作成
+「交通規制情報」（公益財団法人日本道路交通情報センター）を加工して作成
 ```
 
 > ⚠️ **GT スコアおよび幅員区分の判定は、上記データを GTGO が独自に加工・算出したものであり、国土交通省および OpenStreetMap が作成または保証するものではありません。**
 > ⚠️ GT Score and road width classification are independently processed and calculated by GTGO from the data above. They are neither created nor endorsed by MLIT or OpenStreetMap.
+> ⚠️ **制限速度は、上記データを GTGO が独自に加工・算出したものであり、公益財団法人日本道路交通情報センターが作成または保証するものではありません。**
+> ⚠️ Speed limits are independently processed and calculated by GTGO from the data above. They are neither created nor endorsed by 公益財団法人日本道路交通情報センター (Japan Road Traffic Information Center).
 
 ## 収録ファイル
 
