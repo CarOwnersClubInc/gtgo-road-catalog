@@ -31,6 +31,9 @@ Attribution / 帰属表記
   「交通規制情報」（公益財団法人日本道路交通情報センター）を加工して作成
   https://www.jartic.or.jp/service/opendata/
 
+  「令和3年度 全国道路・街路交通情勢調査」（国土交通省）を加工して作成
+  https://www.mlit.go.jp/road/census/r3/
+
 Road geometry, names and spots are derived from OpenStreetMap (ODbL 1.0).
 Road width attributes are derived from the National Land Numerical Information
 road dataset (N13, FY2024 edition) published by the Ministry of Land,
@@ -51,6 +54,16 @@ Traffic Information Center), used under CC BY 4.0
 CC BY 4.0(https://creativecommons.org/licenses/by/4.0/legalcode.ja)に基づき利用し、
 GTGO が加工したものを含みます。
 
+Speed limit attributes are also partly derived from the FY2021 road traffic census
+(「令和3年度 全国道路・街路交通情勢調査」) published by the Ministry of Land,
+Infrastructure, Transport and Tourism of Japan, used under the Public Data License
+(Version 1.0) (https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)
+and processed by GTGO.
+
+制限速度は、国土交通省が公開する「令和3年度 全国道路・街路交通情勢調査」を
+公共データ利用規約(第1.0版 / https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)
+に基づき利用し、GTGO が加工したものを含みます。
+
 
 Disclaimer / 免責
 -----------------
@@ -64,7 +77,7 @@ GT スコアおよび幅員区分の判定は、上記データを GTGO が独�
 
 Speed limits are independently processed and calculated by GTGO from the data
 above. They are neither created nor endorsed by 公益財団法人日本道路交通情報センター
-(Japan Road Traffic Information Center).
+(Japan Road Traffic Information Center) or MLIT.
 
 制限速度は、上記データを GTGO が独自に加工・算出したものであり、公益財団法人日本
-道路交通情報センターが作成または保証するものではありません。
+道路交通情報センターおよび国土交通省が作成または保証するものではありません。
